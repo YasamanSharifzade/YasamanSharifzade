@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Yasi 👋
 
-<!--
-**YasamanSharifzade/YasamanSharifzade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** with a background in Computer Engineering.  
+I work with **Python (pandas, seaborn, matplotlib)**, **SQL**, and **Power BI**.
 
-Here are some ideas to get you started:
+## 🔍 What I do
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Building clear visualizations and dashboards
+- Writing reproducible analytics code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech stack
+- Python: pandas, numpy, seaborn, matplotlib
+- Databases: SQL (SQLite, PostgreSQL)
+- BI: Power BI
+- Tools: Git, GitHub
+
+## 📂 Selected projects
+- EDA on unemployment data (Python, pandas, seaborn)
+- Data cleaning pipeline for CSV files
+- Simple sales dashboard (Power BI)
+
+Feel free to explore my repositories 👇
